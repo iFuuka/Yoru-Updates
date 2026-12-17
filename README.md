@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/iFuuka/Yoru-Updates/releases/latest/download/Yoru.exe"><img src="docs/media/download.png" alt="Скачать Yoru.exe для Windows x64" width="277"></a>
   &nbsp;
-  <a href="docs/media/yoru-themes.mp4"><img src="docs/media/demo.png" alt="Посмотреть темы, видео на 30 секунд" width="215"></a>
+  <a href="#живые-темы"><img src="docs/media/demo.png" alt="Посмотреть восемь живых тем" width="215"></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,19 @@
 2. Запусти браузер. Для работы нужны Windows x64, [.NET Framework 4.8](https://dotnet.microsoft.com/ru-ru/download/dotnet-framework/net48) и [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
 3. Нажми <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd>. Выбери тему, настрой движение и реши, с какой стороны держать вкладки.
 
-![Оформление Yoru. Справа видны темы, слева открыта стартовая страница с ночным Киото](docs/media/appearance.webp)
+## Живые темы
+
+От лепестков сакуры в Киото до северного сияния над фьордом. Для каждого пространства можно выбрать свою сцену, настроить скорость движения или полностью остановить анимацию.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/appearance.webp">
+  <img src="docs/media/themes.webp" width="100%" alt="Восемь тем Yoru в движении. Ночной Киото, После дождя, Лисья роща, Последний поезд, Край моря, Орбита, Шёлк и Северный свет.">
+</picture>
+
+<p align="center">
+  <a href="docs/media/appearance.webp">Настройки оформления</a> ·
+  <a href="https://github.com/iFuuka/Yoru-Updates/raw/refs/heads/main/docs/media/yoru-themes.mp4">Скачать видео в полном размере (MP4, 30 секунд)</a>
+</p>
 
 ## Что попробовать
 
